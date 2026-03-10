@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/model/User.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/dao/DBUtil.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/controller/admin/AdminDashboardServlet.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/controller/member/MemberHomeServlet.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/filter/AuthFilter.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/META-INF/context.xml</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/controller/HomeServlet.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/model/Product.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/filter/EncodingFilter.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/dao/ProductDAO.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/login.jsp</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/member/home.jsp</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/admin/dashboard.jsp</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/index.jsp</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/src/java/controller/ProductsServlet.java</file>
+            <file>file:/C:/Users/Admin/Desktop/PRJ301%20code/NongSanViet/NongSanViet/web/products.jsp</file>
+        </group>
+    </open-files>
+</project-private>

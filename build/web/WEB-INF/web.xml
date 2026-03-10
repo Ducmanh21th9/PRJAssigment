@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+  <display-name>NongSanViet</display-name>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <!-- Servlets -->
+  <servlet>
+    <servlet-name>HomeServlet</servlet-name>
+    <servlet-class>controller.HomeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>HomeServlet</servlet-name>
+    <url-pattern>/home</url-pattern>
+  </servlet-mapping>
+    <servlet>
+  <servlet-name>CartServlet</servlet-name>
+  <servlet-class>controller.CartServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>CartServlet</servlet-name>
+  <url-pattern>/cart</url-pattern>
+</servlet-mapping>
+
+<servlet>
+  <servlet-name>CheckoutServlet</servlet-name>
+  <servlet-class>controller.CheckoutServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>CheckoutServlet</servlet-name>
+  <url-pattern>/checkout</url-pattern>
+</servlet-mapping>
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>controller.LoginServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/login</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>controller.RegisterServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/register</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>controller.LogoutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/logout</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AdminDashboardServlet</servlet-name>
+    <servlet-class>controller.admin.AdminDashboardServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AdminDashboardServlet</servlet-name>
+    <url-pattern>/admin/dashboard</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AdminProductsServlet</servlet-name>
+    <servlet-class>controller.admin.AdminProductsServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AdminProductsServlet</servlet-name>
+    <url-pattern>/admin/products</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AdminMembersServlet</servlet-name>
+    <servlet-class>controller.admin.AdminMembersServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AdminMembersServlet</servlet-name>
+    <url-pattern>/admin/members</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AdminOrdersServlet</servlet-name>
+    <servlet-class>controller.admin.AdminOrdersServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AdminOrdersServlet</servlet-name>
+    <url-pattern>/admin/orders</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ChatBotServlet</servlet-name>
+    <servlet-class>controller.ChatBotServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ChatBotServlet</servlet-name>
+    <url-pattern>/chat-bot</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>MemberHomeServlet</servlet-name>
+    <servlet-class>controller.member.MemberHomeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>MemberHomeServlet</servlet-name>
+    <url-pattern>/member/home</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>MemberOrdersServlet</servlet-name>
+    <servlet-class>controller.member.MemberOrdersServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>MemberOrdersServlet</servlet-name>
+    <url-pattern>/member/orders</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ProfileServlet</servlet-name>
+    <servlet-class>controller.member.ProfileServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ProfileServlet</servlet-name>
+    <url-pattern>/member/profile</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ChangePasswordServlet</servlet-name>
+    <servlet-class>controller.member.ChangePasswordServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ChangePasswordServlet</servlet-name>
+    <url-pattern>/member/change-password</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteAccountServlet</servlet-name>
+    <servlet-class>controller.member.DeleteAccountServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DeleteAccountServlet</servlet-name>
+    <url-pattern>/member/delete-account</url-pattern>
+  </servlet-mapping>
+
+  <!-- SubscriptionServlet: xem gói & nâng cấp -->
+  <servlet>
+    <servlet-name>SubscriptionServlet</servlet-name>
+    <servlet-class>controller.SubscriptionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubscriptionServlet</servlet-name>
+    <url-pattern>/subscription/plans</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>SubscriptionServlet</servlet-name>
+    <url-pattern>/subscription/upgrade</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>SubscriptionServlet</servlet-name>
+    <url-pattern>/subscription/success</url-pattern>
+  </servlet-mapping>
+
+  <!-- Filters (Encoding trước Auth) -->
+  <filter>
+    <filter-name>EncodingFilter</filter-name>
+    <filter-class>filter.EncodingFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>EncodingFilter</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+
+  <filter>
+    <filter-name>AuthFilter</filter-name>
+    <filter-class>filter.AuthFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+  
+  <!-- SubscriptionFilter: kiểm soát quyền truy cập tính năng theo gói -->
+  <filter>
+    <filter-name>SubscriptionFilter</filter-name>
+    <filter-class>filter.SubscriptionFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>SubscriptionFilter</filter-name>
+    <!-- Chỉ áp dụng cho khu vực member & subscription để tránh phá flow public/admin -->
+    <url-pattern>/member/*</url-pattern>
+    <url-pattern>/subscription/*</url-pattern>
+  </filter-mapping>
+      <servlet>
+    <servlet-name>ProductsServlet</servlet-name>
+    <servlet-class>controller.ProductsServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ProductsServlet</servlet-name>
+    <url-pattern>/products</url-pattern>
+  </servlet-mapping>
+</web-app>
